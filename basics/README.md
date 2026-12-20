@@ -4,3 +4,4 @@
 - 2-bring_me_home: Changes the working directory to the user's home directory.
 - 1-listit: Lists the contents of the current directory.
 - 4-listmorefiles: Displays all current directory contents, including hidden files, in long format.
+- 5-listfilesdigitonly: Displays all files in long format with numeric user and group IDs.
